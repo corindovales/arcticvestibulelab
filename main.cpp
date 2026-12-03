@@ -51,9 +51,22 @@ void shift_left() {
     (void)shifted;
 }
 
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int misty_grove();
-extern "C" void golden_marble();
-extern "C" void golden_lantern();
+extern "C" void cobalt_spruce();
+extern "C" void prime_hollow();
 
 int main() {
     fibonacci_step();
@@ -63,7 +76,9 @@ int main() {
     text_length();
     product_range();
     shift_left();
-    golden_marble();
-    golden_lantern();
+    half_value();
+    balanced_sum();
+    cobalt_spruce();
+    prime_hollow();
     return misty_grove();
 }
