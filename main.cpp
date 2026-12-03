@@ -45,11 +45,22 @@ void product_range() {
     (void)acc;
 }
 
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int misty_grove();
-extern "C" void cedar_quartz();
-extern "C" void hidden_hollow();
-extern "C" void gentle_signal();
-extern "C" void quiet_ember();
+extern "C" void frost_thorn();
+extern "C" void still_boulder();
+extern "C" void silver_lantern();
 
 int main() {
     fibonacci_step();
@@ -58,9 +69,10 @@ int main() {
     integer_power();
     text_length();
     product_range();
-    cedar_quartz();
-    hidden_hollow();
-    gentle_signal();
-    quiet_ember();
+    half_value();
+    shift_left();
+    frost_thorn();
+    still_boulder();
+    silver_lantern();
     return misty_grove();
 }
