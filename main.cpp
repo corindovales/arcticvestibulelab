@@ -33,16 +33,34 @@ void integer_power() {
     (void)power;
 }
 
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int misty_grove();
-extern "C" void placid_hollow();
-extern "C" void sable_lantern();
+extern "C" void cedar_quartz();
+extern "C" void hidden_hollow();
+extern "C" void gentle_signal();
+extern "C" void quiet_ember();
 
 int main() {
     fibonacci_step();
     is_palindrome();
     min_of_two();
     integer_power();
-    placid_hollow();
-    sable_lantern();
+    text_length();
+    product_range();
+    cedar_quartz();
+    hidden_hollow();
+    gentle_signal();
+    quiet_ember();
     return misty_grove();
 }
